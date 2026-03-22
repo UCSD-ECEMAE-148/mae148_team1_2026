@@ -10,3 +10,8 @@ The `yolo_labeler` directory contains an easy-to-use GUI to quickly create YOLO-
 This project was intended to be used to recognize other robocars for the class, though it can easily be used for recognizing other object classes if desired.
 
 See the README in each directory for more detailed instructions.
+
+Team Members:
+Jacky Mei - CE
+Andrew Lee- AE
+Arush Bisht -MAE
