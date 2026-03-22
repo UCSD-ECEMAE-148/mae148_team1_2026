@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+yolo_detection/dataset/images/train/*
+yolo_detection/dataset/images/val/*
+yolo_detection/dataset/labels/train/*
+yolo_detection/dataset/labels/val/*
+yolo_detection/runs/*
